@@ -1,0 +1,63 @@
+<resources>
+    <!-- Common -->
+    <string name="app_name">CriminalIntent</string>
+
+    <!-- Crime form -->
+    <string name="crime_title_hint">Enter a title for the crime</string>
+    <string name="crime_title_label">Title</string>
+    <string name="crime_details_label">Details</string>
+    <string name="crime_solved_label">Solved</string>
+    <string name="new_crime">New Crime</string>
+    <string name="crime_suspect_text">Choose Suspect</string>
+    <string name="crime_report_text">Send Crime Report</string>
+    <string name="send_report">Send crime report via</string>
+    <string name="date_picker_hint">Select date</string>
+    <string name="crime_call_text">Call Suspect</string>
+    <string name="crime_category_label">Crime Category</string>
+    <string name="crime_recipient_label">Recipient Surname</string>
+    <string name="crime_recipient_hint">Enter recipient surname</string>
+    <string name="crime_save_text">Send Information</string>
+    <string name="crime_list_text">Recipient List</string>
+
+    <!-- Categories -->
+    <string name="category_administrative">Administrative</string>
+    <string name="category_criminal">Criminal</string>
+    <string name="category_especially_grave">Especially Grave</string>
+    <string name="category_other">Other</string>
+
+    <!-- Messages and errors -->
+    <string name="error_empty_title">Please enter a title for the crime</string>
+    <string name="error_not_solved">Please check the Solved checkbox</string>
+    <string name="error_empty_title_and_not_solved">Please enter a title and check Solved</string>
+    <string name="error_permission_contacts">Permission to read contacts was not granted</string>
+    <string name="error_choose_suspect">Choose a suspect first</string>
+    <string name="error_empty_recipient">Enter the recipient surname</string>
+    <string name="error_recipient_category">The recipient surname does not match the selected category</string>
+    <string name="toast_phone_received">Phone number received</string>
+    <string name="error_no_phone">The contact has no phone number</string>
+    <string name="toast_saved_for">Information saved for %1$s</string>
+
+    <!-- Report -->
+    <string name="crime_report_solved">Solved</string>
+    <string name="crime_report_unsolved">Not solved</string>
+    <string name="crime_report_template">Crime information: %1$s\nDate: %2$s\nCategory: %3$s\nStatus: %4$s\nSuspect: %5$s\nPhone: %6$s\nResponsible person: %7$s</string>
+
+    <!-- Recipient list -->
+    <string name="recipient_list_title">Recipient List</string>
+    <string name="recipient_list_empty">The list is empty</string>
+    <string name="recipient_responsible">Responsible person: %1$s</string>
+    <string name="button_back">Back</string>
+    <string name="button_back_to_list">Back to list</string>
+    <string name="recipient_detail_title">Information for the Recipient</string>
+    <string name="recipient_detail_template">Recipient: %1$s\nCrime category: %2$s\nCrime information: %3$s\nCrime date: %4$s\nSuspect: %5$s\nSuspect phone: %6$s\nResponsible person: %7$s\nStatus: %8$s</string>    <string name="recipient_item_template">%1$d. %2$s\nCategory: %3$s</string>
+
+    <!-- Snackbar -->
+    <string name="snackbar_solved">Crime marked as solved!</string>
+    <string name="snackbar_unsolved">Crime marked as unsolved</string>
+    <string name="snackbar_cancel">CANCEL</string>
+    <string name="snackbar_action_cancelled">Action cancelled</string>
+
+    <!-- Room -->
+    <string name="room_not_initialized">Database is not initialized</string>
+    <string name="room_crime_saved">Crime saved to the database</string>
+</resources>

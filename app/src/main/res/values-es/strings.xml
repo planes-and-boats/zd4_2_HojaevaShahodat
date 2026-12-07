@@ -1,0 +1,63 @@
+<resources>
+    <!-- Común -->
+    <string name="app_name">CriminalIntent</string>
+
+    <!-- Formulario del crimen -->
+    <string name="crime_title_hint">Introduzca un título para el crimen</string>
+    <string name="crime_title_label">Título</string>
+    <string name="crime_details_label">Detalles</string>
+    <string name="crime_solved_label">Solucionado</string>
+    <string name="new_crime">Crimen Nuevo</string>
+    <string name="crime_suspect_text">Elegir Sospechoso</string>
+    <string name="crime_report_text">Enviar el Informe del Crimen</string>
+    <string name="send_report">Enviar el informe del crimen a través de</string>
+    <string name="date_picker_hint">Seleccionar fecha</string>
+    <string name="crime_call_text">Llamar al sospechoso</string>
+    <string name="crime_category_label">Categoría del crimen</string>
+    <string name="crime_recipient_label">Apellido del destinatario</string>
+    <string name="crime_recipient_hint">Introduzca el apellido del destinatario</string>
+    <string name="crime_save_text">Enviar información</string>
+    <string name="crime_list_text">Lista de destinatarios</string>
+
+    <!-- Categorías -->
+    <string name="category_administrative">Administrativos</string>
+    <string name="category_criminal">Penales</string>
+    <string name="category_especially_grave">Especialmente graves</string>
+    <string name="category_other">Otros</string>
+
+    <!-- Mensajes y errores -->
+    <string name="error_empty_title">Por favor, introduzca un título para el crimen</string>
+    <string name="error_not_solved">Por favor, marque la casilla Solucionado</string>
+    <string name="error_empty_title_and_not_solved">Por favor, introduzca un título y marque Solucionado</string>
+    <string name="error_permission_contacts">No se ha concedido permiso para leer los contactos</string>
+    <string name="error_choose_suspect">Primero elija un sospechoso</string>
+    <string name="error_empty_recipient">Introduzca el apellido del destinatario</string>
+    <string name="error_recipient_category">El apellido del destinatario no coincide con la categoría seleccionada</string>
+    <string name="toast_phone_received">Número de teléfono recibido</string>
+    <string name="error_no_phone">El contacto no tiene número de teléfono</string>
+    <string name="toast_saved_for">Información guardada para %1$s</string>
+
+    <!-- Informe -->
+    <string name="crime_report_solved">Resuelto</string>
+    <string name="crime_report_unsolved">No resuelto</string>
+    <string name="crime_report_template">Información del crimen: %1$s\nFecha: %2$s\nCategoría: %3$s\nEstado: %4$s\nSospechoso: %5$s\nTeléfono: %6$s\nResponsable: %7$s</string>
+
+    <!-- Lista de destinatarios -->
+    <string name="recipient_list_title">Lista de destinatarios</string>
+    <string name="recipient_list_empty">La lista está vacía</string>
+    <string name="recipient_responsible">Responsable: %1$s</string>
+    <string name="button_back">Atrás</string>
+    <string name="button_back_to_list">Volver a la lista</string>
+    <string name="recipient_detail_title">Información para el destinatario</string>
+    <string name="recipient_detail_template">Destinatario: %1$s\nCategoría del crimen: %2$s\nInformación del crimen: %3$s\nFecha del crimen: %4$s\nSospechoso: %5$s\nTeléfono del sospechoso: %6$s\nResponsable: %7$s\nEstado: %8$s</string>    <string name="recipient_item_template">%1$d. %2$s\nCategoría: %3$s</string>
+
+    <!-- Snackbar -->
+    <string name="snackbar_solved">¡El crimen ha sido marcado como resuelto!</string>
+    <string name="snackbar_unsolved">El crimen ha sido marcado como no resuelto</string>
+    <string name="snackbar_cancel">CANCELAR</string>
+    <string name="snackbar_action_cancelled">Acción cancelada</string>
+
+    <!-- Room -->
+    <string name="room_not_initialized">La base de datos no está inicializada</string>
+    <string name="room_crime_saved">Crimen guardado en la base de datos</string>
+</resources>

@@ -1,0 +1,63 @@
+<resources>
+    <!-- Общие -->
+    <string name="app_name">CriminalIntent</string>
+
+    <!-- Форма преступления -->
+    <string name="crime_title_hint">Введите название преступления</string>
+    <string name="crime_title_label">Название</string>
+    <string name="crime_details_label">Детали</string>
+    <string name="crime_solved_label">Раскрыто</string>
+    <string name="new_crime">Новое преступление</string>
+    <string name="crime_suspect_text">Выбрать подозреваемого</string>
+    <string name="crime_report_text">Отправить отчёт о преступлении</string>
+    <string name="send_report">Отправить отчёт через</string>
+    <string name="date_picker_hint">Выберите дату</string>
+    <string name="crime_call_text">Позвонить подозреваемому</string>
+    <string name="crime_category_label">Категория преступления</string>
+    <string name="crime_recipient_label">Фамилия получателя</string>
+    <string name="crime_recipient_hint">Введите фамилию получателя</string>
+    <string name="crime_save_text">Отправить информацию</string>
+    <string name="crime_list_text">Список получателей</string>
+
+    <!-- Категории -->
+    <string name="category_administrative">Административные</string>
+    <string name="category_criminal">Уголовные</string>
+    <string name="category_especially_grave">Особо тяжкие</string>
+    <string name="category_other">Прочие</string>
+
+    <!-- Сообщения и ошибки -->
+    <string name="error_empty_title">Пожалуйста, введите название преступления</string>
+    <string name="error_not_solved">Пожалуйста, отметьте «Раскрыто»</string>
+    <string name="error_empty_title_and_not_solved">Введите название и отметьте «Раскрыто»</string>
+    <string name="error_permission_contacts">Разрешение на чтение контактов не предоставлено</string>
+    <string name="error_choose_suspect">Сначала выберите подозреваемого</string>
+    <string name="error_empty_recipient">Введите фамилию получателя</string>
+    <string name="error_recipient_category">Фамилия получателя не подходит для выбранной категории</string>
+    <string name="toast_phone_received">Номер телефона получен</string>
+    <string name="error_no_phone">У контакта нет номера телефона</string>
+    <string name="toast_saved_for">Информация сохранена для %1$s</string>
+
+    <!-- Отчёт -->
+    <string name="crime_report_solved">Раскрыто</string>
+    <string name="crime_report_unsolved">Не раскрыто</string>
+    <string name="crime_report_template">Информация о преступлении: %1$s\nДата: %2$s\nКатегория: %3$s\nСтатус: %4$s\nПодозреваемый: %5$s\nТелефон: %6$s\nОтветственное лицо: %7$s</string>
+
+    <!-- Список получателей -->
+    <string name="recipient_list_title">Список получателей</string>
+    <string name="recipient_list_empty">Список пока пуст</string>
+    <string name="recipient_responsible">Ответственное лицо: %1$s</string>
+    <string name="button_back">Назад</string>
+    <string name="button_back_to_list">Вернуться к списку</string>
+    <string name="recipient_detail_title">Информация для получателя</string>
+    <string name="recipient_detail_template">Получатель: %1$s\nКатегория преступления: %2$s\nИнформация о преступлении: %3$s\nДата преступления: %4$s\nПодозреваемый: %5$s\nТелефон подозреваемого: %6$s\nОтветственное лицо: %7$s\nСтатус: %8$s</string>    <string name="recipient_item_template">%1$d. %2$s\nКатегория: %3$s</string>
+
+    <!-- Snackbar -->
+    <string name="snackbar_solved">Преступление отмечено как раскрытое!</string>
+    <string name="snackbar_unsolved">Преступление отмечено как нераскрытое</string>
+    <string name="snackbar_cancel">ОТМЕНА</string>
+    <string name="snackbar_action_cancelled">Действие отменено</string>
+
+    <!-- Room -->
+    <string name="room_not_initialized">База данных не инициализирована</string>
+    <string name="room_crime_saved">Преступление сохранено в базу данных</string>
+</resources>
